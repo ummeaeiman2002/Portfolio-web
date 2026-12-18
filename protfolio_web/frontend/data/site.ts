@@ -64,7 +64,7 @@ export const LOCATION: string | null = null;
  * Values still pointing at example.com are rendered with a visible notice.
  */
 export const CONTACT = {
-  email: "hello@example.com",
+  email: "missahsanahsan@gmail.com",
   socials: [] as { label: string; href: string }[],
 } as const;
 
